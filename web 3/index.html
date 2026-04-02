@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Chat UI Clone - MVP</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="logo">🤖</div>
+        <div>
+          <h1>AI Chat</h1>
+          <small>MVP clone</small>
+        </div>
+      </div>
+      <button id="newChatBtn" class="btn btn-ghost">+ New Chat</button>
+      <div class="chat-list" id="chatList"></div>
+    </aside>
+
+    <div class="main-panel">
+      <header class="topbar">
+        <button id="sidebarToggle" class="btn btn-icon" aria-label="Toggle sidebar">☰</button>
+        <div class="header-title" id="chatHeader">Start a conversation</div>
+      </header>
+
+      <main class="chat-main">
+        <div id="emptyState" class="empty-state">
+          <p>Welcome! Type a message to begin.</p>
+        </div>
+        <div id="messages" class="messages" aria-live="polite"></div>
+      </main>
+
+      <form id="messageForm" class="composer" autocomplete="off">
+        <textarea id="messageInput" class="message-input" rows="1" placeholder="Type your message..." required></textarea>
+        <button type="submit" id="sendBtn" class="btn btn-primary" disabled>Send</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
